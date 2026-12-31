@@ -3,7 +3,29 @@
 What we sell, in what order, and what we deliberately don't sell yet. Draft: edit as discovery calls teach us more.
 Sales approach notes come from the "first $10K client" webinar (`reference/first-10k-client-webinar.txt`); the points that apply to us are in section 5.
 
-## 1. The one-line offer
+## 0. Proposed direction (2026-12-31)
+
+Where this section disagrees with the text below, this section wins.
+
+| Before | Problem | Now |
+|---|---|---|
+| Main promise is faster replies | [Meta's agent](https://about.fb.com/news/2026/06/meta-business-agent/) answers, qualifies and books | Show every quote, job and balance with no next step |
+| Clinics first | Health data, and three competing first customers across our notes | Companies that quote, install and service: solar, then aircon |
+| Audit both free (§5) and paid (§6) | Free work attracts people who won't buy | Paid audit with a refund guarantee ([PRICING.md](PRICING.md)) |
+| BackHome Page baseline as first proof | The Meta app is in development mode and only sees testers | First proof from sheets and exports, which need no Meta approval |
+| Ten client screens | Owners don't log in; each screen needs support | One daily list and one weekly message |
+| Retainer for review and tuning | Client may cancel once the leak is fixed | Include work that never ends: collections, service reminders |
+
+**What an owner pays for first:** 1) collecting earned money, 2) closing sent quotes, 3) unsticking paid jobs, 4) repeat customers,
+5) new leads, 6) ad attribution, 7) dashboards. The prototype mostly covers number 5.
+
+**Kept:** service before software, measure before changing, no lead generation, no per-client code.
+
+**Stop rule:** if 30 owner conversations produce no paid audit, stop and move lead-to-booking tracking into MobiHost.
+
+**What could prove this wrong:** installers too busy to buy, the solar rush cooling, free tools (OpenSolar) being enough, records too messy, Facebook restricted in the Philippines.
+
+## 1. The one-line offer (previous)
 
 > **"You'll stop losing Messenger inquiries, and you'll see in pesos what slow replies were costing you."**
 
@@ -60,12 +82,12 @@ When a client asks for more leads, the answer is "let's first make sure you conv
 - **Pitch first, build after payment.** The POC is enough to demo; don't build M3-M6 before someone pays.
 - **Target a person, not an industry.** Start with owners we know: short-stay hosts (BackHome network, PocketHost users), clinics, and local service businesses in our city.
 - **Warm circle first** (contacts, ex-coworkers, the hosts we already know), then the city: chamber of commerce, BNI, host and clinic owner groups. Cold email last.
-- **Free audit as the door opener:** "Give us Page access for 2 weeks; we'll show you how many inquiries waited over an hour and what that's worth." The leak report is the proof and the price anchor.
+- **Paid audit as the door opener** (see [PRICING.md](PRICING.md)): "Show us last month's quotes and payments; we'll list every one with no next step and what it's worth." The leak report is the proof and the price anchor.
 - **Price on value, not hours.** Setup fee (audit + onboarding) + monthly retainer. Never discount; reduce scope or split payments instead.
 - **Ask for referrals** right after the first win.
 - **Record calls** (with permission) and review them.
 
-## 6. Pricing shape (numbers to validate in discovery)
+## 6. Pricing shape (test numbers now in [PRICING.md](PRICING.md))
 
 | Item | What | How to set it |
 |---|---|---|
