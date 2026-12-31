@@ -579,7 +579,7 @@ Growth path: inline → queue + worker → cron alerts + cached views → monthl
 |---|---|---|
 | 1 | **Inbox: connect clients' Meta inbox directly** (recommended option) | Staff keep replying in Meta Business Suite / the WhatsApp Business app. No Chatwoot in the POC; its adapter stays in the code for later |
 | 2 | **Client dashboard covers all sources, not just Meta** | The portal reads only the canonical tables (contacts, journeys, messages, events). Every source is an adapter that writes those tables: Meta, the events API, booking tools, payments, CSV/Sheets. Each row keeps a `source` column so the dashboard can filter and show "where this came from". Meta is one adapter among many |
-| 3 | **First niche: clinics** | Build and validate `clinic.yaml` first; solar and real estate packs wait |
+| 3 | **First niche: clinics** (proposed change 2026-12-31: solar, then aircon) | Was: build `clinic.yaml` first. Proposed: extend `solar.yaml` past "contract signed"; see `business/BUSINESS_FLOWS.md` |
 | 4 | **Booking capture: use the clinic's existing tool when possible** | Order of preference below |
 | 5 | Meta business verification timing | Open. Recommendation: start in week 1, because it gates connecting any client Page other than yours |
 

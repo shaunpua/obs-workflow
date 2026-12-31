@@ -9,6 +9,8 @@
 | Doc | Read it when |
 |---|---|
 | [BUSINESS_MODEL.md](business/BUSINESS_MODEL.md) | Deciding what to offer, pricing, lead-gen question, 90-day plan |
+| [PRICING.md](business/PRICING.md) | Quoting: plans, add-ons, terms, fee check |
+| [BUSINESS_FLOWS.md](business/BUSINESS_FLOWS.md) | Choosing a business type; what to observe in each; solar end to end |
 | [CLIENT_ONBOARDING.md](business/CLIENT_ONBOARDING.md) | Signing a client: what we need from them, Meta structure, checklist |
 | [SERVICE_OPERATIONS.md](business/SERVICE_OPERATIONS.md) | Running a client month: who does what, our SLOs, change requests |
 | `reference/` | Third-party webinar transcript. Local only, git-ignored |
